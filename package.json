@@ -1,0 +1,13 @@
+{
+  "name": "trmnl-surf",
+  "version": "1.0.0",
+  "description": "TRMNL BYOS surf conditions display",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "express": "^4.18.2"
+  }
+}
